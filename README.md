@@ -1,42 +1,7 @@
-<img width="1675" height="929" alt="Screenshot 2025-11-09 at 2 59 41 PM" src="https://github.com/user-attachments/assets/eea5b826-4e72-4b3b-bd40-c9c88846b6ef" />
-
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
 ## V Films - Portfolio Website
 A modern, responsive single-page web application built for V Films showcasing their film production, branding, and art curation services.
+
+<img width="1675" height="929" alt="Screenshot 2025-11-09 at 2 59 41 PM" src="https://github.com/user-attachments/assets/eea5b826-4e72-4b3b-bd40-c9c88846b6ef" />
 
 ## 🌟 Project Overview
 V Films is where stories find their voice and form. This portfolio website demonstrates the company's expertise in Films, Brands, and Art through an elegant and interactive user interface.
