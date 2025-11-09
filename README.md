@@ -1,4 +1,4 @@
-<img width="1675" height="929" alt="Screenshot 2025-11-09 at 2 59 41 PM" src="https://github.com/user-attachments/assets/eea5b826-4e72-4b3b-bd40-c9c88846b6ef" />This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+<img width="1675" height="929" alt="Screenshot 2025-11-09 at 2 59 41 PM" src="https://github.com/user-attachments/assets/eea5b826-4e72-4b3b-bd40-c9c88846b6ef" />
 
 ## Getting Started
 
