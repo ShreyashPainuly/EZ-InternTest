@@ -16,18 +16,18 @@ Live Demo: https://ez-intern-test.vercel.app/
 ✅ Performance Optimized - Built with Next.js 14+ for optimal performance <br/>
 ✅ Accessible - Semantic HTML and proper ARIA labels
 
-## 🛠️ Tech Stack
-Framework: Next.js 14+ (App Router)
-Styling: Tailwind CSS
-Font: Google Fonts (Halant, Island Moments, Instrument Sans)
-Icons: Lucide React
-Language: JavaScript (React)
+## 🛠️ Tech Stack:
+Framework: Next.js 14+ (App Router) <br/>
+Styling: Tailwind CSS <br/>
+Font: Google Fonts (Halant, Island Moments, Instrument Sans) <br/>
+Icons: Lucide React <br/>
+Language: JavaScript (React) <br/>
 Deployment: Vercel
 
-## 📋 Prerequisites
-Before you begin, ensure you have the following installed:
-Node.js (v18 or higher)
-npm or yarn
+## 📋 Prerequisites:
+Before you begin, ensure you have the following installed: <br/>
+Node.js (v18 or higher) <br/>
+npm or yarn <br/>
 Git
 
 ## 🚀 Getting Started:
@@ -56,12 +56,13 @@ yarn dev
 4.Open http://localhost:3000 in your browser to see the result.
 
 ## 📁 Project Structure:
-EZ-InternTest/
-├── app/
+```bash
+EZ-InternTest/ 
+├── app/ 
 │   ├── page.js           # Main homepage component
 │   ├── layout.js         # Root layout
 │   └── globals.css       # Global styles
-├── public/
+├── public/ 
 │   ├── VFilms.png        # Logo
 │   ├── BG.png            # Background pattern
 │   ├── HeroMandala.png   # Hero section mandala
@@ -79,38 +80,44 @@ EZ-InternTest/
 │   ├── Menu.png          # Mobile menu icon
 │   ├── slashLine.svg     # Divider line
 │   └── MandalaBorder.svg # Border decoration
-├── package.json
-├── tailwind.config.js
+├── package.json 
+├── tailwind.config.js 
 ├── next.config.js
 └── README.md
+```
 
 ## 🎨 Sections:
-1.Hero Section - Introduction to V Films with mandala design
-2.Team Section - Stats and brand collaborations
-3.Services Section - Film Production, Branding, and Art Curation
-4.Contact Section - Interactive form with validation
+1.Hero Section - Introduction to V Films with mandala design <br/>
+2.Team Section - Stats and brand collaborations <br/>
+3.Services Section - Film Production, Branding, and Art Curation <br/>
+4.Contact Section - Interactive form with validation <br/>
 
 ## 📝 Form Validation:
-The contact form includes comprehensive validation:
-✅ All fields are required
-✅ Email format validation
-✅ Phone number must be exactly 10 digits
-✅ Real-time error messages
-✅ Success message on submission
+The contact form includes comprehensive validation: <br/>
+✅ All fields are required <br/>
+✅ Email format validation <br/>
+✅ Phone number must be exactly 10 digits <br/>
+✅ Real-time error messages <br/>
+✅ Success message on submission <br/>
 
 ## API Integration:
-The form submits to:
+The form submits to: <br/>
+```bash
 POST https://vernanbackend.ezlab.in/api/contact-us/
+```
 
 Request Body:
+```bash
 json{
   "name": "John Doe",
   "email": "john@example.com",
   "phone": "9876543210",
   "message": "Your message here"
 }
+```
 
 Success Response (200):
+```bash
 json{
   "id": 49,
   "name": "John Doe",
@@ -120,22 +127,23 @@ json{
   "created_at": "2025-10-10T05:27:59.371578Z",
   "updated_at": "2025-10-10T05:27:59.371598Z"
 }
+```
 
 ## 📱 Responsive Breakpoints:
-Mobile: 320px - 640px
-Tablet: 640px - 1024px
-Mini Desktop: 1024px - 1280px
+Mobile: 320px - 640px <br/>
+Tablet: 640px - 1024px <br/>
+Mini Desktop: 1024px - 1280px <br/>
 Desktop: 1280px+
 
 ## 🎭 Design Credits:
-Design Inspiration: https://www.figma.com/design/1EUuNvrVUVWuYkTG0OmpMj/EZ-Labs-Assignment?node-id=1-11946&t=X6q7sdACF2aZlaAs-0
-Fonts: Google Fonts
+Design Inspiration: https://www.figma.com/design/1EUuNvrVUVWuYkTG0OmpMj/EZ-Labs-Assignment?node-id=1-11946&t=X6q7sdACF2aZlaAs-0 <br/>
+Fonts: Google Fonts <br/>
 Icons: Lucide React
 
 ## 🌐 Browser Support:
-Chrome (latest)
-Firefox (latest)
-Safari (latest)
+Chrome (latest) <br/>
+Firefox (latest) <br/>
+Safari (latest) <br/>
 Edge (latest)
 
 ## 🤝Contributing:
@@ -145,11 +153,11 @@ Contributions, issues, and feature requests are welcome!
 This project is created as part of a technical assignment for V Films.
 
 ## 👨‍💻 Author:
-Shreyash Painuly
-GitHub: @ShreyashPainuly
+Shreyash Painuly <br/>
+GitHub: @ShreyashPainuly <br/>
 Email: shreyashpainulyog@gmail.com
 
 ## 🙏 Acknowledgments:
-V Films team for the opportunity
-EZ Labs for the assignment brief
+EZ team for the opportunity <br/>
+EZ Labs for the assignment brief <br/>
 Next.js and Tailwind CSS communities
