@@ -9,11 +9,11 @@ V Films is where stories find their voice and form. This portfolio website demon
 Live Demo: https://ez-intern-test.vercel.app/
 
 ## 🎯 Features:
-✅ Fully Responsive Design - Optimized for mobile, tablet, and desktop
-✅ Smooth Navigation - Sticky header with smooth scroll to sections
-✅ Interactive Contact Form - Complete form validation with API integration
-✅ Modern UI/UX - Beautiful animations, hover effects, and transitions
-✅ Performance Optimized - Built with Next.js 14+ for optimal performance
+✅ Fully Responsive Design - Optimized for mobile, tablet, and desktop <br/>
+✅ Smooth Navigation - Sticky header with smooth scroll to sections <br/>
+✅ Interactive Contact Form - Complete form validation with API integration <br/>
+✅ Modern UI/UX - Beautiful animations, hover effects, and transitions <br/>
+✅ Performance Optimized - Built with Next.js 14+ for optimal performance <br/>
 ✅ Accessible - Semantic HTML and proper ARIA labels
 
 ## 🛠️ Tech Stack
