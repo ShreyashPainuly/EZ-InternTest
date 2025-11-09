@@ -118,14 +118,17 @@ json{
 
 Success Response (200):
 ```bash
-json{
-  "id": 49,
-  "name": "John Doe",
-  "email": "john@example.com",
-  "phone": "9876543210",
-  "message": "Your message here",
-  "created_at": "2025-10-10T05:27:59.371578Z",
-  "updated_at": "2025-10-10T05:27:59.371598Z"
+{
+  "message": "Contact request submitted and email sent successfully",
+  "data" : {
+    "id": 49,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "9876543210",
+    "message": "Your message here",
+    "created_at": "2025-10-10T05:27:59.371578Z",
+    "updated_at": "2025-10-10T05:27:59.371598Z"
+  }
 }
 ```
 
