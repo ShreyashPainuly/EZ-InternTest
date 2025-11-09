@@ -26,13 +26,13 @@ Deployment: Vercel
 
 ## 📋 Prerequisites:
 Before you begin, ensure you have the following installed: <br/>
-Node.js (v18 or higher) <br/>
-npm or yarn <br/>
-Git
+1.Node.js (v18 or higher) <br/>
+2.npm or yarn <br/>
+3.Git
 
 ## 🚀 Getting Started:
 
-Installation:
+Installation: <br/>
 1.Clone the repository:
 ```bash
 git clone https://github.com/yourusername/EZ-InternTest.git
